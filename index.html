@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Palosebo Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Palosebo 🪵</h1>
+  <p>Press <b>SPACE</b> repeatedly to climb the pole!</p>
+  
+  <div id="game">
+    <div id="pole"></div>
+    <div id="climber">
+      <div class="head"></div>
+      <div class="body"></div>
+      <div class="arm left"></div>
+      <div class="arm right"></div>
+      <div class="leg left"></div>
+      <div class="leg right"></div>
+    </div>
+    <div id="top">🏆 Prize!</div>
+  </div>
+
+  <div id="info">Climb to the top before sliding down!</div>
+  <div id="timer">⏱️ Time: 0.0s</div>
+
+  <button onclick="resetGame()">Restart</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
